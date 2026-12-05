@@ -7,7 +7,6 @@
 
 <a id="top"></a>
 
-<h2 align="center">Rishikesh Mahajan</h2>
 <p align="center"><a href="https://rishikeshmahajan.netlify.app/"><img src="./assets/links/website.svg" alt="rishikeshmahajan.netlify.app" height="28"></a> <a href="mailto:rishimahajan2410@gmail.com"><img src="./assets/links/email.svg" alt="rishimahajan2410@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/rishikeshgmahajan"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 <p align="center"><a href="#dive-log">Dive log</a> &nbsp;·&nbsp; <a href="#sightings">Sightings</a> &nbsp;·&nbsp; <a href="#top">Back to top</a></p>
 
