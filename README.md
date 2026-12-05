@@ -5,12 +5,19 @@
 </picture>
 </p>
 
-<p align="center"><b>Rishikesh Mahajan</b></p>
-<p align="center"><a href="https://rishikeshmahajan.netlify.app/"><img src="./assets/links/website.svg" alt="rishikeshmahajan.netlify.app" height="28"></a> <a href="mailto:rishimahajan2410@gmail.com"><img src="./assets/links/email.svg" alt="rishimahajan2410@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/rishikeshgmahajan"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+<h2 align="center">Rishikesh Mahajan</h2>
+<p align="center">🌐 <a href="https://rishikeshmahajan.netlify.app/">Website</a> &nbsp;·&nbsp; ✉️ <a href="mailto:rishimahajan2410@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rishikeshgmahajan">LinkedIn</a></p>
 
-**Currently diving into:** Building out AushadhCheck and practicing Python, data pipelines, and beginner ML/NLP/CV workflows.
+<table width="100%">
+  <tr>
+    <td align="center">
+      <h3>🌊 Currently diving into</h3>
+      <p>Building out AushadhCheck and practicing Python, data pipelines, and beginner ML/NLP/CV workflows.</p>
+    </td>
+  </tr>
+</table>
 
-#### Dive log
+<h3 align="center">🫧 Dive log</h3>
 
 <p align="center">
 <picture>
@@ -20,7 +27,7 @@
 </p>
 
 <details>
-<summary><sub>Reading the dive log</sub></summary>
+<summary align="center"><strong>📖 Reading the dive log</strong></summary>
 
 - **Depth:** one metre per contribution in the last 12 months. 266 m puts you in the twilight zone. The zones are the ocean’s real ones: sunlit to 200 m, twilight to 1,000 m, midnight to 4,000 m, abyssal to 6,000 m and hadal below that, down to the Challenger Deep at 10,935 m.
 - **The descent:** your year as one dive, left to right. The line drops as contributions add up and runs flat through breaks. Each bubble is an active day; bigger bubbles are busier days. You reached the twilight zone on August 24.
@@ -33,16 +40,31 @@
 
 </details>
 
-#### Sightings
+<h3 align="center">🐠 Sightings</h3>
 
-- **[TallyTools](https://github.com/rishikeshgmahajan/TallyTools)** · A simple and powerful Python library for converting, validating, and performing arithmetic with tally marks.  
-  <sub>Python</sub>
-- **[AgroSaathi](https://github.com/rehaniranii/AgroSaathi)**  
-  <sub>HTML · ★ 1</sub>
-- **[Agricultural-Land-use-Pattern-Analysis-Tool](https://github.com/rishikeshgmahajan/Agricultural-Land-use-Pattern-Analysis-Tool)**  
-  <sub>Python</sub>
-- **[CO-PO-Matrix-Visualization-Tool](https://github.com/rishikeshgmahajan/CO-PO-Matrix-Visualization-Tool)**  
-  <sub>CSS</sub>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/rishikeshgmahajan/TallyTools">TallyTools</a></h4>
+      <p>A simple and powerful Python library for converting, validating, and performing arithmetic with tally marks.</p>
+      <sub>Python</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/rehaniranii/AgroSaathi">AgroSaathi</a></h4>
+      <sub>HTML · ★ 1</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/rishikeshgmahajan/Agricultural-Land-use-Pattern-Analysis-Tool">Agricultural-Land-use-Pattern-Analysis-Tool</a></h4>
+      <sub>Python</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/rishikeshgmahajan/CO-PO-Matrix-Visualization-Tool">CO-PO-Matrix-Visualization-Tool</a></h4>
+      <sub>CSS</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
 <picture>
