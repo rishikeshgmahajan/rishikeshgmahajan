@@ -111,11 +111,11 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=071711&border=1E4D36&stroke=14532D&ring=FDE047&fire=F59E0B&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=86EFAC&sideLabels=A7F3D0&dates=D1FAE5&hide_current_streak=true&hide_longest_streak=true&card_width=310" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=F3FAF5&border=86C59A&stroke=B7E1C4&ring=D97706&fire=B45309&currStreakNum=0B3D26&sideNums=0B3D26&currStreakLabel=15803D&sideLabels=16422F&dates=15803D&hide_current_streak=true&hide_longest_streak=true&card_width=310" />
     <img src="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=071711&border=1E4D36&stroke=14532D&ring=FDE047&fire=F59E0B&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=86EFAC&sideLabels=A7F3D0&dates=D1FAE5&hide_current_streak=true&hide_longest_streak=true&card_width=310" height="185" alt="GitHub Total Contributions" />
-  </picture>&nbsp;&nbsp;<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rishikeshgmahajan&show_icons=true&include_all_commits=true&border_radius=12&bg_color=071711&border_color=1E4D36&title_color=86EFAC&text_color=D1FAE5&icon_color=FDE047" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=rishikeshgmahajan&show_icons=true&include_all_commits=true&border_radius=12&bg_color=F3FAF5&border_color=86C59A&title_color=0B3D26&text_color=16422F&icon_color=D97706" />
-    <img src="https://github-readme-stats.vercel.app/api?username=rishikeshgmahajan&show_icons=true&include_all_commits=true&border_radius=12&bg_color=071711&border_color=1E4D36&title_color=86EFAC&text_color=D1FAE5&icon_color=FDE047" height="185" alt="GitHub Stats" />
-  </picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=rishikeshgmahajan&show_icons=true&include_all_commits=true&border_radius=12&bg_color=071711&border_color=1E4D36&title_color=86EFAC&text_color=D1FAE5&icon_color=FDE047" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=rishikeshgmahajan&show_icons=true&include_all_commits=true&border_radius=12&bg_color=F3FAF5&border_color=86C59A&title_color=0B3D26&text_color=16422F&icon_color=D97706" />
+  <img src="https://github-stats-extended.vercel.app/api?username=rishikeshgmahajan&show_icons=true&include_all_commits=true&border_radius=12&bg_color=071711&border_color=1E4D36&title_color=86EFAC&text_color=D1FAE5&icon_color=FDE047" height="185" alt="GitHub Stats" />
+</picture>
 </p>
 
 <br />
