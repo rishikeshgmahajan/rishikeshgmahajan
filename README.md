@@ -130,15 +130,6 @@
   </picture>
 </div>
 
-<!-- Adaptive Forest Wave Footer -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:0A2E20,100:041510&height=90&section=footer" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:16A34A,50:86C59A,100:F3FAF5&height=90&section=footer" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:0A2E20,100:041510&height=90&section=footer" width="100%" alt="Footer Wave" />
-  </picture>
-</div>
-
 <br />
 
 <!-- Adaptive Forest Footer -->
@@ -158,3 +149,11 @@
     <a href="#">↑ Back to top</a>
   </sub>
 </p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:0A2E20,100:041510&height=90&section=footer" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:16A34A,50:86C59A,100:F3FAF5&height=90&section=footer" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:0A2E20,100:041510&height=90&section=footer" width="100%" alt="Footer Wave" />
+  </picture>
+</div>
