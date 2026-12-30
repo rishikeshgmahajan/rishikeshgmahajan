@@ -1,0 +1,40 @@
+<svg viewBox="0 0 860 64" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .ct { font: 700 7.5px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .g1 { fill: #064E3B; }
+      .g2 { fill: #065F46; }
+      .g3 { fill: #15803D; }
+      .tw { animation: codeGlow 3s ease-in-out infinite alternate; }
+      .tw2 { animation-delay: 1.2s; }
+      @keyframes codeGlow { from { opacity: 0.65; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .tw { animation: none; } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="856" height="60" rx="12" fill="#F3FAF5" stroke="#86C59A" stroke-width="2" />
+  <path d="M695 62 L738 34 L772 52 L814 26 L858 62 Z" fill="#9AD4AD" opacity="0.5" />
+  <circle cx="772" cy="22" r="7" fill="#F59E0B" />
+
+  <g class="ct">
+    <text x="730" y="27" class="g3 tw">^</text>
+    <text x="730" y="34.5" class="g2">/1\</text>
+    <text x="730" y="42" class="g1">{0;1}</text>
+    <text x="730" y="49.5" class="g2">[1/0\1]</text>
+    <text x="730" y="57" class="g1">||</text>
+
+    <text x="806" y="19" class="g3 tw2">^</text>
+    <text x="806" y="26.5" class="g2">/0\</text>
+    <text x="806" y="34" class="g3">{1+0}</text>
+    <text x="806" y="41.5" class="g2">[0/1\0]</text>
+    <text x="806" y="49" class="g1">/1;0*1\</text>
+    <text x="806" y="57" class="g1">||</text>
+
+    <text x="838" y="28" class="g3 tw">^</text>
+    <text x="838" y="35.5" class="g2">/0\</text>
+    <text x="838" y="43" class="g1">{1;0}</text>
+    <text x="838" y="50.5" class="g2">/1=0\</text>
+    <text x="838" y="57" class="g1">|</text>
+  </g>
+
+  <text x="30" y="39" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="20" font-weight="700" fill="#0B3D26">GitHub Analytics</text>
+</svg>

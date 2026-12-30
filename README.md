@@ -63,48 +63,30 @@
   </picture>
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/rishikeshgmahajan/TallyTools">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-tallytools-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/project-tallytools-light.svg" />
-          <img src="./assets/project-tallytools-dark.svg" width="100%" alt="TallyTools" />
-        </picture>
-      </a>
-      <br />
-      <img src="https://img.shields.io/github/stars/rishikeshgmahajan/TallyTools?style=flat-square&color=15803D&labelColor=071711" alt="TallyTools Stars" />
-      <img src="https://img.shields.io/pypi/v/TallyTools?style=flat-square&color=92400E&labelColor=451A03" alt="TallyTools PyPI" />
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/rishikeshgmahajan/CO-PO-Matrix-Visualization-Tool">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-copo-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/project-copo-light.svg" />
-          <img src="./assets/project-copo-dark.svg" width="100%" alt="CO-PO Matrix Visualization" />
-        </picture>
-      </a>
-      <br />
-      <img src="https://img.shields.io/github/stars/rishikeshgmahajan/CO-PO-Matrix-Visualization-Tool?style=flat-square&color=15803D&labelColor=071711" alt="CO-PO Stars" />
-      <img src="https://img.shields.io/github/languages/top/rishikeshgmahajan/CO-PO-Matrix-Visualization-Tool?style=flat-square&color=92400E&labelColor=451A03" alt="CO-PO Language" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/rishikeshgmahajan/Agricultural-Land-use-Pattern-Analysis-Tool">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/project-agri-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/project-agri-light.svg" />
-          <img src="./assets/project-agri-dark.svg" width="49%" alt="Agricultural Land-Use Analysis" />
-        </picture>
-      </a>
-      <br />
-      <img src="https://img.shields.io/github/stars/rishikeshgmahajan/Agricultural-Land-use-Pattern-Analysis-Tool?style=flat-square&color=15803D&labelColor=071711" alt="Agri Analysis Stars" />
-      <img src="https://img.shields.io/github/languages/top/rishikeshgmahajan/Agricultural-Land-use-Pattern-Analysis-Tool?style=flat-square&color=92400E&labelColor=451A03" alt="Agri Language" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/rishikeshgmahajan/TallyTools">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-tallytools-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-tallytools-light.svg" />
+      <img src="./assets/project-tallytools-dark.svg" width="48%" alt="TallyTools" />
+    </picture>
+  </a>&nbsp;&nbsp;<a href="https://github.com/rishikeshgmahajan/CO-PO-Matrix-Visualization-Tool">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-copo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-copo-light.svg" />
+      <img src="./assets/project-copo-dark.svg" width="48%" alt="CO-PO Matrix Visualization" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/rishikeshgmahajan/Agricultural-Land-use-Pattern-Analysis-Tool">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-agri-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-agri-light.svg" />
+      <img src="./assets/project-agri-dark.svg" width="48%" alt="Agricultural Land-Use Analysis" />
+    </picture>
+  </a>
+</p>
 
 <br />
 
@@ -130,17 +112,18 @@
 
 <br />
 
-<!-- Streak & Activity Graph -->
+<!-- Total Contributions -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=071711&border=1E4D36&stroke=14532D&ring=FDE047&fire=F59E0B&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=86EFAC&sideLabels=A7F3D0&dates=D1FAE5" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=F3FAF5&border=86C59A&stroke=B7E1C4&ring=D97706&fire=B45309&currStreakNum=0B3D26&sideNums=0B3D26&currStreakLabel=15803D&sideLabels=16422F&dates=15803D" />
-    <img src="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=071711&border=1E4D36&stroke=14532D&ring=FDE047&fire=F59E0B&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=86EFAC&sideLabels=A7F3D0&dates=D1FAE5" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=071711&border=1E4D36&stroke=14532D&ring=FDE047&fire=F59E0B&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=86EFAC&sideLabels=A7F3D0&dates=D1FAE5&hide_current_streak=true&hide_longest_streak=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=F3FAF5&border=86C59A&stroke=B7E1C4&ring=D97706&fire=B45309&currStreakNum=0B3D26&sideNums=0B3D26&currStreakLabel=15803D&sideLabels=16422F&dates=15803D&hide_current_streak=true&hide_longest_streak=true" />
+    <img src="https://streak-stats.demolab.com?user=rishikeshgmahajan&background=071711&border=1E4D36&stroke=14532D&ring=FDE047&fire=F59E0B&currStreakNum=ECFDF5&sideNums=ECFDF5&currStreakLabel=86EFAC&sideLabels=A7F3D0&dates=D1FAE5&hide_current_streak=true&hide_longest_streak=true" alt="GitHub Total Contributions" />
   </picture>
 </div>
 
 <br />
 
+<!-- Contribution Activity Graph -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rishikeshgmahajan&bg_color=071711&color=86EFAC&line=F59E0B&point=FEF3C7&area=true&area_color=14532D&hide_border=false&custom_title=Contribution%20Activity" />
