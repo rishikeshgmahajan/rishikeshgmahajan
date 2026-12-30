@@ -138,3 +138,23 @@
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,50:0A2E20,100:041510&height=90&section=footer" width="100%" alt="Footer Wave" />
   </picture>
 </div>
+
+<br />
+
+<!-- Adaptive Forest Footer -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-forest-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-forest-light.svg" />
+    <img src="./assets/footer-forest-dark.svg" width="100%" alt="Thanks for visiting — Rishikesh Mahajan" />
+  </picture>
+</div>
+
+<p align="center">
+  <sub>
+    <a href="https://rishikeshgmahajan.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://orcid.org/0009-0007-5871-0100">ORCID</a> &nbsp;·&nbsp;
+    <a href="mailto:rishimahajan2410@gmail.com">Email</a> &nbsp;·&nbsp;
+    <a href="#">↑ Back to top</a>
+  </sub>
+</p>

@@ -1,0 +1,96 @@
+<svg viewBox="0 0 860 118" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06130E" />
+      <stop offset="100%" stop-color="#0A241A" />
+    </linearGradient>
+    <clipPath id="clipDark">
+      <rect x="2" y="2" width="856" height="114" rx="11" />
+    </clipPath>
+    <style>
+      .title { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #ECFDF5; text-anchor: middle; }
+      .sub { font: 500 12.5px 'Segoe UI', Arial, sans-serif; fill: #86EFAC; text-anchor: middle; }
+      .micro { font: 500 10.5px 'Segoe UI', Arial, sans-serif; fill: #D1FAE5; text-anchor: middle; opacity: 0.9; }
+      .ct { font: 700 7.5px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .g1 { fill: #15803D; }
+      .g2 { fill: #22C55E; }
+      .g3 { fill: #4ADE80; }
+      .tw { animation: codeGlow 3s ease-in-out infinite alternate; }
+      .tw2 { animation-delay: 1.2s; }
+      .dot { animation: glow 2.6s ease-in-out infinite alternate; }
+      .dot2 { animation: glow 3.2s ease-in-out 0.9s infinite alternate; }
+      @keyframes codeGlow { from { opacity: 0.55; } to { opacity: 1; } }
+      @keyframes glow { from { opacity: 0.2; } to { opacity: 0.95; } }
+      @media (prefers-reduced-motion: reduce) { .tw, .tw2, .dot, .dot2 { animation: none; } }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="857" height="115" rx="12" fill="url(#skyDark)" stroke="#1E4D36" stroke-width="1.5" />
+
+  <g clip-path="url(#clipDark)">
+    
+    <circle cx="668" cy="28" r="14" fill="#FEF3C7" opacity="0.12" />
+    <circle cx="668" cy="28" r="7.5" fill="#FEF3C7" opacity="0.92" />
+    <circle class="dot" cx="212" cy="28" r="1.8" fill="#FDE047" />
+    <circle class="dot2" cx="246" cy="54" r="1.4" fill="#FEF3C7" />
+    <circle class="dot" cx="614" cy="52" r="1.5" fill="#FDE047" />
+    <circle class="dot2" cx="638" cy="22" r="1.2" fill="#FEF3C7" />
+    <circle class="dot" cx="182" cy="68" r="1.6" fill="#4ADE80" />
+    <circle class="dot2" cx="684" cy="66" r="1.6" fill="#4ADE80" />
+
+    
+    <path d="M0 84 Q160 66 320 80 T640 78 T860 76 L860 118 L0 118 Z" fill="#081F13" opacity="0.85" />
+    <path d="M0 94 Q200 78 430 90 T860 86 L860 118 L0 118 Z" fill="#0A2919" opacity="0.9" />
+
+    
+    <g class="ct">
+      <text x="56" y="40" class="g3 tw">^</text>
+      <text x="56" y="49" class="g2">/1\</text>
+      <text x="56" y="58" class="g3">{0;1}</text>
+      <text x="56" y="67" class="g2 tw2">[1/0\1]</text>
+      <text x="56" y="76" class="g1">/0+1\</text>
+      <text x="56" y="85" class="g2">{1:0*1:0}</text>
+      <text x="56" y="94" class="g1">||</text>
+
+      <text x="108" y="58" class="g3 tw2">^</text>
+      <text x="108" y="67" class="g2">/0\</text>
+      <text x="108" y="76" class="g1">{1;0}</text>
+      <text x="108" y="85" class="g2">/1=0\</text>
+      <text x="108" y="94" class="g1">|</text>
+
+      <text x="150" y="70" class="g3 tw">^</text>
+      <text x="150" y="78" class="g2">/1\</text>
+      <text x="150" y="86" class="g1">{0}</text>
+      <text x="150" y="94" class="g1">|</text>
+    </g>
+
+    
+    <g class="ct">
+      <text x="710" y="70" class="g3 tw2">^</text>
+      <text x="710" y="78" class="g2">/0\</text>
+      <text x="710" y="86" class="g1">{1}</text>
+      <text x="710" y="94" class="g1">|</text>
+
+      <text x="752" y="58" class="g3 tw">^</text>
+      <text x="752" y="67" class="g2">/1\</text>
+      <text x="752" y="76" class="g1">{0;1}</text>
+      <text x="752" y="85" class="g2">/0=1\</text>
+      <text x="752" y="94" class="g1">|</text>
+
+      <text x="804" y="40" class="g3 tw2">^</text>
+      <text x="804" y="49" class="g2">/0\</text>
+      <text x="804" y="58" class="g3">{1+0}</text>
+      <text x="804" y="67" class="g2 tw">[0/1\0]</text>
+      <text x="804" y="76" class="g1">/1;0*1\</text>
+      <text x="804" y="85" class="g2">&lt;0/1\0&gt;</text>
+      <text x="804" y="94" class="g1">||</text>
+    </g>
+
+    
+    <path d="M0 100 Q200 92 430 94 T860 93 L860 118 L0 118 Z" fill="#0E3B21" />
+  </g>
+
+  <text x="430" y="43" class="title">Thanks for visiting the trail</text>
+  <text x="430" y="65" class="sub">Rishikesh Mahajan  ·  CSBS @ KJSSE'29  ·  Mumbai</text>
+  <text x="430" y="109" class="micro">Turning messy data into useful tools  ·  Python · FinTech · Gen AI</text>
+</svg>
