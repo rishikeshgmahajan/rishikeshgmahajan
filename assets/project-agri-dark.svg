@@ -1,0 +1,58 @@
+<svg viewBox="0 0 420 148" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .ct { font: 700 7.5px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .g1 { fill: #15803D; }
+      .g2 { fill: #22C55E; }
+      .g3 { fill: #4ADE80; }
+      .tw { animation: codeGlow 3s ease-in-out infinite alternate; }
+      .tw2 { animation-delay: 1.2s; }
+      .sway { animation: s 3.5s ease-in-out infinite alternate; transform-origin: 338px 124px; }
+      @keyframes codeGlow { from { opacity: 0.55; } to { opacity: 1; } }
+      @keyframes s { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+      @media (prefers-reduced-motion: reduce) { .tw, .sway { animation: none; } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="416" height="144" rx="12" fill="#071711" stroke="#1E4D36" stroke-width="2" />
+
+  
+  <path d="M318,38 Q323,32 328,38 Q333,32 338,38" fill="none" stroke="#A7F3D0" stroke-width="1.5" stroke-linecap="round" />
+
+  
+  <path d="M298 146 Q358 108 418 124 L418 146 Z" fill="#0F3524" />
+
+  
+  <g class="sway">
+    <path d="M326 124 Q322 98 318 74" stroke="#EAB308" stroke-width="1.8" fill="none" />
+    <path d="M338 122 Q338 94 338 66" stroke="#FDE047" stroke-width="1.8" fill="none" />
+    <path d="M350 124 Q354 98 358 76" stroke="#EAB308" stroke-width="1.8" fill="none" />
+    <ellipse cx="338" cy="64" rx="3.8" ry="7.5" fill="#FDE047" />
+    <ellipse cx="318" cy="72" rx="3.2" ry="6.5" fill="#F59E0B" />
+    <ellipse cx="358" cy="74" rx="3.2" ry="6.5" fill="#F59E0B" />
+  </g>
+
+  
+  <g class="ct">
+    <text x="386" y="46" class="g3 tw">^</text>
+    <text x="386" y="54" class="g2">/0\</text>
+    <text x="386" y="62" class="g3">{1;0}</text>
+    <text x="386" y="70" class="g2 tw2">[0+1=0]</text>
+    <text x="386" y="78" class="g1">/1*0\</text>
+    <text x="386" y="86" class="g3">{0:1;0:1}</text>
+    <text x="386" y="94" class="g2">&lt;1/0\1&gt;</text>
+    <text x="386" y="102" class="g1 tw">/0{1;0}0\</text>
+    <text x="386" y="110" class="g1">||</text>
+    <text x="386" y="118" class="g1">||</text>
+  </g>
+
+  <text x="22" y="36" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="16" font-weight="700" fill="#86EFAC">Agricultural Land-Use Analysis</text>
+  <text x="22" y="66" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="12.5" fill="#D1FAE5">Analytical pipeline evaluating 181,626</text>
+  <text x="22" y="85" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="12.5" fill="#D1FAE5">survey records for regional trends.</text>
+
+  <rect x="22" y="108" width="58" height="22" rx="5" fill="#0F2A1F" stroke="#256343" />
+  <text x="51" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#FDE68A">Python</text>
+  <rect x="88" y="108" width="94" height="22" rx="5" fill="#0F2A1F" stroke="#256343" />
+  <text x="135" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#86EFAC">Data Pipelines</text>
+  <rect x="190" y="108" width="68" height="22" rx="5" fill="#0F2A1F" stroke="#256343" />
+  <text x="224" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#D1FAE5">Analytics</text>
+</svg>

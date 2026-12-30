@@ -1,0 +1,50 @@
+<svg viewBox="0 0 420 148" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .ct { font: 700 7.5px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .g1 { fill: #064E3B; }
+      .g2 { fill: #065F46; }
+      .g3 { fill: #15803D; }
+      .tw { animation: codeGlow 3s ease-in-out infinite alternate; }
+      .tw2 { animation-delay: 1.1s; }
+      .n { animation: p 2.6s ease-in-out infinite alternate; }
+      .n2 { animation-delay: 0.9s; }
+      @keyframes codeGlow { from { opacity: 0.65; } to { opacity: 1; } }
+      @keyframes p { from { opacity: 0.5; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .tw, .n { animation: none; } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="416" height="144" rx="12" fill="#F3FAF5" stroke="#86C59A" stroke-width="2" />
+
+  
+  <path d="M364 98 L328 74 M364 98 L400 74 M364 66 L338 48 M364 66 L390 48" stroke="#15803D" stroke-width="1.3" opacity="0.65" />
+  <circle class="n" cx="328" cy="74" r="4.5" fill="#16A34A" />
+  <circle class="n n2" cx="400" cy="74" r="4.5" fill="#22C55E" />
+  <circle class="n" cx="338" cy="48" r="4" fill="#D97706" />
+  <circle class="n n2" cx="390" cy="48" r="4" fill="#15803D" />
+
+  
+  <g class="ct">
+    <text x="364" y="38" class="g3 tw">^</text>
+    <text x="364" y="47" class="g2">/1\</text>
+    <text x="364" y="56" class="g3">{0;1}</text>
+    <text x="364" y="65" class="g2 tw2">[1+0=1]</text>
+    <text x="364" y="74" class="g1">&lt;0|1|0&gt;</text>
+    <text x="364" y="83" class="g3 tw">/1:0:1\</text>
+    <text x="364" y="92" class="g2">{0;1;0;1}</text>
+    <text x="364" y="101" class="g1">/0[1;0;1]0\</text>
+    <text x="364" y="111" class="g1">|1|</text>
+    <text x="364" y="120" class="g1">||</text>
+  </g>
+
+  <text x="22" y="36" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B3D26">CO-PO Matrix Visualization</text>
+  <text x="22" y="66" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="12.5" fill="#16422F">Full-stack CO-PO mapping dashboards</text>
+  <text x="22" y="85" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="12.5" fill="#16422F">with JavaScript, FastAPI &amp; NLP.</text>
+
+  <rect x="22" y="108" width="76" height="22" rx="5" fill="#E1F2E6" stroke="#86C59A" />
+  <text x="60" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#92400E">JavaScript</text>
+  <rect x="106" y="108" width="60" height="22" rx="5" fill="#E1F2E6" stroke="#86C59A" />
+  <text x="136" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#15803D">FastAPI</text>
+  <rect x="174" y="108" width="44" height="22" rx="5" fill="#E1F2E6" stroke="#86C59A" />
+  <text x="196" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#0B3D26">NLP</text>
+</svg>

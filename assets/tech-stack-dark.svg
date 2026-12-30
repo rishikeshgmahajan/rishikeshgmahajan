@@ -1,0 +1,117 @@
+<svg viewBox="0 0 860 296" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .hdr { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #ECFDF5; }
+      .cat { font: 700 11px 'Segoe UI', Arial, sans-serif; fill: #FDE68A; letter-spacing: 0.7px; }
+      .pill { fill: #0F2A1F; stroke: #256343; stroke-width: 1.2; }
+      .ptxt { font: 600 12px 'Segoe UI', Arial, sans-serif; fill: #D1FAE5; }
+      .ct { font: 700 8px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .g1 { fill: #15803D; }
+      .g2 { fill: #22C55E; }
+      .g3 { fill: #4ADE80; }
+      .trunk { fill: #166534; }
+      .tw { animation: codeGlow 3s ease-in-out infinite alternate; }
+      .tw2 { animation-delay: 1.3s; }
+      .vine { animation: sway 4s ease-in-out infinite alternate; transform-origin: 830px 2px; }
+      .leaf { animation: fall 6s ease-in-out infinite; }
+      @keyframes codeGlow { from { opacity: 0.55; } to { opacity: 1; } }
+      @keyframes sway { from { transform: rotate(-2deg); } to { transform: rotate(2.5deg); } }
+      @keyframes fall { 0% { transform: translate(0,0) rotate(0deg); opacity: 0; } 20% { opacity: 0.9; } 80% { opacity: 0.8; } 100% { transform: translate(-45px, 120px) rotate(130deg); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .vine, .leaf, .tw { animation: none; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="292" rx="14" fill="#071711" stroke="#1E4D36" stroke-width="2" />
+
+  
+  <g class="vine">
+    <path d="M826 2 Q808 38 820 74 Q828 96 814 114" stroke="#1E6B42" stroke-width="2.5" fill="none" />
+    <ellipse cx="812" cy="28" rx="9" ry="4.5" transform="rotate(-30 812 28)" fill="#15803D" />
+    <ellipse cx="826" cy="54" rx="9" ry="4.5" transform="rotate(28 826 54)" fill="#16A34A" />
+    <ellipse cx="811" cy="84" rx="8" ry="4" transform="rotate(-25 811 84)" fill="#22C55E" />
+  </g>
+  <ellipse class="leaf" cx="768" cy="28" rx="6" ry="3" fill="#4ADE80" />
+
+  
+  <g class="ct">
+    <text x="792" y="136" class="g3 tw">^</text>
+    <text x="792" y="145" class="g2">/1\</text>
+    <text x="792" y="154" class="g3">{0;1}</text>
+    <text x="792" y="163" class="g2 tw2">[1/0\1]</text>
+    <text x="792" y="172" class="g1">/0+1\</text>
+    <text x="792" y="181" class="g3">{1:0*1:0}</text>
+    <text x="792" y="190" class="g2">[0;1=0;1]</text>
+    <text x="792" y="199" class="g3 tw">&lt;1/0+1\0&gt;</text>
+    <text x="792" y="208" class="g2">{0/1*0\1;0}</text>
+    <text x="792" y="217" class="g1">[1;0+1=0;1]</text>
+    <text x="792" y="226" class="g2">/0{1;0;1}0\</text>
+    <text x="792" y="235" class="trunk">|1|</text>
+    <text x="792" y="244" class="trunk">||</text>
+  </g>
+
+  
+  <g class="ct">
+    <text x="698" y="194" class="g3 tw2">^</text>
+    <text x="698" y="203" class="g2">/0\</text>
+    <text x="698" y="212" class="g1">{1;0}</text>
+    <text x="698" y="221" class="g3 tw">[0+1=0]</text>
+    <text x="698" y="230" class="g2">/1*0\</text>
+    <text x="698" y="239" class="g1">{0:1;0:1}</text>
+    <text x="698" y="248" class="g2 tw2">[1/0\1;0]</text>
+    <text x="698" y="257" class="g3">&lt;0{1+0}1&gt;</text>
+    <text x="698" y="266" class="g1">/1[0;1]0\</text>
+    <text x="698" y="275" class="trunk">||</text>
+    <text x="698" y="284" class="trunk">||</text>
+  </g>
+
+  
+  <g transform="translate(730, 226)">
+    <path d="M0 64 Q48 56 128 64 L128 68 L0 68 Z" fill="#0D2B1E" />
+    <ellipse cx="52" cy="44" rx="30" ry="17" fill="#C2410C" />
+    <path d="M74 48 Q106 54 110 34 Q100 22 86 38 Z" fill="#C2410C" />
+    <path d="M104 29 Q111 32 109 39 Q100 39 99 33 Z" fill="#FEF3C7" />
+    <ellipse cx="26" cy="36" rx="13" ry="11" fill="#EA580C" />
+    <polygon points="18,28 19,16 27,25" fill="#EA580C" />
+    <polygon points="28,26 35,15 37,28" fill="#EA580C" />
+    <polygon points="19,21 20,16 23,21" fill="#451A03" />
+    <polygon points="31,21 35,15 36,22" fill="#451A03" />
+    <circle cx="14" cy="37" r="2" fill="#1C1917" />
+    <path d="M22 33 Q25 35 28 33" stroke="#1C1917" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  </g>
+
+  <text x="30" y="40" class="hdr">Tech Stack</text>
+  <line x1="30" y1="53" x2="710" y2="53" stroke="#1E4D36" stroke-width="1.5" />
+
+  
+  <text x="30" y="89" class="cat">LANGUAGES</text>
+  <rect class="pill" x="165" y="72" width="68" height="26" rx="6" /><text x="199" y="89" text-anchor="middle" class="ptxt">Python</text>
+  <rect class="pill" x="243" y="72" width="42" height="26" rx="6" /><text x="264" y="89" text-anchor="middle" class="ptxt">C</text>
+  <rect class="pill" x="295" y="72" width="56" height="26" rx="6" /><text x="323" y="89" text-anchor="middle" class="ptxt">Rust</text>
+
+  
+  <text x="30" y="135" class="cat">AI / ML &amp; NLP</text>
+  <rect class="pill" x="165" y="118" width="136" height="26" rx="6" /><text x="233" y="135" text-anchor="middle" class="ptxt">Google Gemini API</text>
+  <rect class="pill" x="311" y="118" width="64" height="26" rx="6" /><text x="343" y="135" text-anchor="middle" class="ptxt">spaCy</text>
+  <rect class="pill" x="385" y="118" width="162" height="26" rx="6" /><text x="466" y="135" text-anchor="middle" class="ptxt">Sentence-Transformers</text>
+  <rect class="pill" x="557" y="118" width="98" height="26" rx="6" /><text x="606" y="135" text-anchor="middle" class="ptxt">LLMs &amp; NLP</text>
+
+  <rect class="pill" x="165" y="152" width="68" height="26" rx="6" /><text x="199" y="169" text-anchor="middle" class="ptxt">TF-IDF</text>
+  <rect class="pill" x="243" y="152" width="124" height="26" rx="6" /><text x="305" y="169" text-anchor="middle" class="ptxt">Cosine Similarity</text>
+  <rect class="pill" x="377" y="152" width="138" height="26" rx="6" /><text x="446" y="169" text-anchor="middle" class="ptxt">Data Preprocessing</text>
+  <rect class="pill" x="525" y="152" width="126" height="26" rx="6" /><text x="588" y="169" text-anchor="middle" class="ptxt">Machine Learning</text>
+
+  
+  <text x="30" y="215" class="cat">FRAMEWORKS</text>
+  <rect class="pill" x="165" y="198" width="72" height="26" rx="6" /><text x="201" y="215" text-anchor="middle" class="ptxt">FastAPI</text>
+  <rect class="pill" x="247" y="198" width="98" height="26" rx="6" /><text x="296" y="215" text-anchor="middle" class="ptxt">MERN Stack</text>
+  <rect class="pill" x="355" y="198" width="104" height="26" rx="6" /><text x="407" y="215" text-anchor="middle" class="ptxt">Tailwind CSS</text>
+  <rect class="pill" x="469" y="198" width="86" height="26" rx="6" /><text x="512" y="215" text-anchor="middle" class="ptxt">Bootstrap</text>
+
+  
+  <text x="30" y="261" class="cat">DATA &amp; TOOLS</text>
+  <rect class="pill" x="165" y="244" width="96" height="26" rx="6" /><text x="213" y="261" text-anchor="middle" class="ptxt">PostgreSQL</text>
+  <rect class="pill" x="271" y="244" width="68" height="26" rx="6" /><text x="305" y="261" text-anchor="middle" class="ptxt">MySQL</text>
+  <rect class="pill" x="349" y="244" width="48" height="26" rx="6" /><text x="373" y="261" text-anchor="middle" class="ptxt">Git</text>
+  <rect class="pill" x="407" y="244" width="68" height="26" rx="6" /><text x="441" y="261" text-anchor="middle" class="ptxt">GitHub</text>
+  <rect class="pill" x="485" y="244" width="56" height="26" rx="6" /><text x="513" y="261" text-anchor="middle" class="ptxt">PyPI</text>
+</svg>

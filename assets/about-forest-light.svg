@@ -1,0 +1,87 @@
+<svg viewBox="0 0 860 228" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .hdr { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #0B3D26; }
+      .txt { font: 400 13.5px 'Segoe UI', Arial, sans-serif; fill: #16422F; }
+      .hl { font-weight: 700; fill: #15803D; }
+      .ct { font: 700 8.5px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .ct-sm { font: 700 8px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .g1 { fill: #064E3B; }
+      .g2 { fill: #065F46; }
+      .g3 { fill: #15803D; }
+      .trunk { fill: #064E3B; }
+      .tw { animation: codeGlow 3s ease-in-out infinite alternate; }
+      .tw2 { animation-delay: 1.2s; }
+      .eye { animation: blink 4.5s ease-in-out infinite; transform-origin: center; }
+      .fly { animation: drift 3.4s ease-in-out infinite alternate; }
+      .f2 { animation-delay: 1.4s; }
+      @keyframes codeGlow { from { opacity: 0.65; } to { opacity: 1; } }
+      @keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(0.15); } }
+      @keyframes drift { 0% { opacity: 0.25; transform: translateY(0px); } 100% { opacity: 0.9; transform: translateY(-9px); } }
+      @media (prefers-reduced-motion: reduce) { .eye, .fly, .tw { animation: none; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="856" height="224" rx="14" fill="#F3FAF5" stroke="#86C59A" stroke-width="2" />
+
+  <path d="M858 58 Q812 68 752 66" stroke="#78350F" stroke-width="4" fill="none" stroke-linecap="round" />
+  <path d="M770 67 Q763 59 758 63 Q762 71 770 67 Z" fill="#16A34A" />
+  <g transform="translate(788, 22)">
+    <ellipse cx="18" cy="24" rx="13" ry="18" fill="#6B3E26" />
+    <ellipse cx="18" cy="29" rx="7" ry="10" fill="#B45309" opacity="0.45" />
+    <polygon points="9,11 11,2 16,9" fill="#6B3E26" />
+    <polygon points="27,11 25,2 20,9" fill="#6B3E26" />
+    <circle class="eye" cx="13" cy="14" r="2.7" fill="#FEF08A" />
+    <circle class="eye" cx="23" cy="14" r="2.7" fill="#FEF08A" />
+    <polygon points="16,17 20,17 18,21" fill="#D97706" />
+  </g>
+
+  
+  <g class="ct-sm">
+    <text x="754" y="159" class="g3 tw">^</text>
+    <text x="754" y="167" class="g2">/0\</text>
+    <text x="754" y="175" class="g1">{1;0}</text>
+    <text x="754" y="183" class="g3 tw2">[0+1=0]</text>
+    <text x="754" y="191" class="g2">/1*0\</text>
+    <text x="754" y="199" class="g1">{0:1;0:1}</text>
+    <text x="754" y="207" class="g2">[1/0\1;0]</text>
+    <text x="754" y="214" class="trunk">||</text>
+    <text x="754" y="221" class="trunk">||</text>
+  </g>
+
+  
+  <g class="ct">
+    <text x="814" y="138" class="g3 tw2">^</text>
+    <text x="814" y="146.5" class="g2">/1\</text>
+    <text x="814" y="155" class="g3">{0;1}</text>
+    <text x="814" y="163.5" class="g2 tw">[1/0\1]</text>
+    <text x="814" y="172" class="g1">/0+1\</text>
+    <text x="814" y="180.5" class="g3">{1:0*1:0}</text>
+    <text x="814" y="189" class="g2">[0;1=0;1]</text>
+    <text x="814" y="197.5" class="g3 tw2">&lt;1/0+1\0&gt;</text>
+    <text x="814" y="206" class="g1">/0{1;0;1}0\</text>
+    <text x="814" y="214" class="trunk">|1|</text>
+    <text x="814" y="221" class="trunk">|_|</text>
+  </g>
+
+  <circle class="fly" cx="732" cy="118" r="2.4" fill="#D97706" />
+  <circle class="fly f2" cx="826" cy="114" r="2" fill="#D97706" />
+
+  <text x="30" y="40" class="hdr">About Me</text>
+  <line x1="30" y1="53" x2="732" y2="53" stroke="#B7E1C4" stroke-width="1.5" />
+
+  <circle cx="36" cy="78" r="3" fill="#15803D" />
+  <text x="48" y="83" class="txt"><tspan class="hl">CSBS Sophomore @ KJSSE'29</tspan> · Minor in FinTech · Honors in Gen AI</text>
+
+  <circle cx="36" cy="108" r="3" fill="#15803D" />
+  <text x="48" y="113" class="txt">Currently building <tspan class="hl">AushadhCheck</tspan> &amp; diving into Python, ML, NLP &amp; CV</text>
+
+  <circle cx="36" cy="138" r="3" fill="#15803D" />
+  <text x="48" y="143" class="txt">Author of <tspan class="hl">TallyTools</tspan> on PyPI · Contributing to open-source repos</text>
+
+  <circle cx="36" cy="168" r="3" fill="#15803D" />
+  <text x="48" y="173" class="txt"><tspan class="hl">SIH</tspan> Internal Qualifier (2025 &amp; 2026) · 1★ CodeChef</text>
+
+  <circle cx="36" cy="198" r="3" fill="#15803D" />
+  <text x="48" y="203" class="txt">Turning messy data into useful tools — open to collaborating</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg viewBox="0 0 420 148" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .ct { font: 700 7.5px 'Courier New', Consolas, monospace; text-anchor: middle; }
+      .g1 { fill: #064E3B; }
+      .g2 { fill: #065F46; }
+      .g3 { fill: #15803D; }
+      .tw { animation: codeGlow 3s ease-in-out infinite alternate; }
+      .tw2 { animation-delay: 1.2s; }
+      .dot { animation: glow 2.8s ease-in-out infinite alternate; }
+      @keyframes codeGlow { from { opacity: 0.65; } to { opacity: 1; } }
+      @keyframes glow { from { opacity: 0.3; } to { opacity: 0.9; } }
+      @media (prefers-reduced-motion: reduce) { .tw, .dot { animation: none; } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="416" height="144" rx="12" fill="#F3FAF5" stroke="#86C59A" stroke-width="2" />
+
+  
+  <g class="ct">
+    <text x="384" y="46" class="g3 tw">^</text>
+    <text x="384" y="54" class="g2">/1\</text>
+    <text x="384" y="62" class="g3">{0;1}</text>
+    <text x="384" y="70" class="g2 tw2">[1/0\1]</text>
+    <text x="384" y="78" class="g1">/0+1\</text>
+    <text x="384" y="86" class="g3">{1:0*1:0}</text>
+    <text x="384" y="94" class="g2">&lt;0/1\0&gt;</text>
+    <text x="384" y="102" class="g1 tw">/1{0;1}1\</text>
+    <text x="384" y="110" class="g1">||</text>
+    <text x="384" y="118" class="g1">||</text>
+  </g>
+
+  
+  <rect x="296" y="86" width="60" height="32" rx="8" fill="#92400E" stroke="#78350F" stroke-width="1.5" />
+  <path d="M307 93 L307 111 M316 93 L316 111 M325 93 L325 111 M334 93 L334 111 M302 110 L340 94" stroke="#FEF3C7" stroke-width="2" stroke-linecap="round" />
+  <path d="M346 86 Q351 75 358 81 Q352 89 346 86 Z" fill="#16A34A" />
+  <circle class="dot" cx="352" cy="54" r="2.3" fill="#D97706" />
+
+  <text x="22" y="36" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="16" font-weight="700" fill="#0B3D26">TallyTools</text>
+  <text x="22" y="66" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="12.5" fill="#16422F">Zero-dependency Python library on PyPI</text>
+  <text x="22" y="85" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="12.5" fill="#16422F">for tally conversion &amp; arithmetic.</text>
+
+  <rect x="22" y="108" width="58" height="22" rx="5" fill="#E1F2E6" stroke="#86C59A" />
+  <text x="51" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#92400E">Python</text>
+  <rect x="88" y="108" width="46" height="22" rx="5" fill="#E1F2E6" stroke="#86C59A" />
+  <text x="111" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#15803D">PyPI</text>
+  <rect x="142" y="108" width="82" height="22" rx="5" fill="#E1F2E6" stroke="#86C59A" />
+  <text x="183" y="123" text-anchor="middle" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-size="11" font-weight="600" fill="#0B3D26">Open Source</text>
+</svg>
